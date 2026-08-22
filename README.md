@@ -29,7 +29,7 @@ It uses MPRIS to read the current Spotify track and supports multiple synchroniz
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/spotify-lyrics-overlay.git
+git clone https://github.com/akshitbhagaf-coder/spotify-lyrics-overlay.git
 cd spotify-lyrics-overlay
 python -m venv .venv
 source .venv/bin/activate
